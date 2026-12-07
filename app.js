@@ -1,0 +1,7 @@
+const $=s=>document.querySelector(s);const pages=["active","features","manage"];
+const markers=["Phantom","DreamLand","Ice Wall","Moco","Clu","Shirou","Iris","Dreki"];
+markers.forEach((name,i)=>{let b=document.createElement("button");b.className="chip"+(i===2?" active":"");b.textContent=name;b.onclick=()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));b.classList.add("active")};$("#markers").append(b)});
+$("#unlock").onclick=()=>{if(!$("#key").value.trim()){ $("#loginmsg").textContent="Enter an access key to continue.";return;}$("#login").classList.add("hidden");$("#app").classList.remove("hidden");$("#device").textContent="DEMO-"+Math.random().toString(36).slice(2,8).toUpperCase()};
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>{pages.forEach(p=>$("#"+p).classList.toggle("hidden",p!==b.dataset.page));document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("selected",x===b))});
+$("#add").onclick=()=>$("#addmsg").textContent="Demo action complete.";
+document.querySelectorAll("[data-modal]").forEach(b=>b.onclick=()=>{$("#modaltitle").textContent=b.dataset.modal;$("#modal").classList.remove("hidden")});$("#close").onclick=()=>$("#modal").classList.add("hidden");$("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.add("hidden")};

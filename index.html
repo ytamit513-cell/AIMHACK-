@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIM HACK</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="login" class="login-wrap"><section class="login card"><div class="logo">AIM<br><b>HACK</b></div><label>ACCESS KEY</label><input id="key" placeholder="AMHK-XXXX|XXXX-XXXX"><button id="unlock">UNLOCK</button><small id="loginmsg">no key? contact your seller.</small></section></main>
+<div id="app" class="hidden"><header><div class="logo small">AIM <b>HACK</b></div><span class="device">DEVICE ID: <b id="device"></b></span></header>
+<section id="active" class="page"><h2>ACTIVE</h2><div class="card"><p class="muted">STATUS</p><h3><span class="dot"></span> Connected</h3><p class="muted">Demo interface — no game modification is performed.</p><button class="secondary" id="add">ADD TO APP</button><p id="addmsg" class="muted"></p></div></section>
+<section id="features" class="page hidden"><h2>FEATURES</h2>
+<div class="card"><div class="row"><label>◉ MARKER TYPE</label><input type="checkbox" class="switch" checked></div><div class="chips" id="markers"></div></div>
+<div class="card"><div class="row"><label>Ⅱ AIM LAG</label><input type="checkbox" class="switch" checked></div><div class="subrow">when firing <input type="checkbox" class="switch" checked></div><div class="subrow">when scoping <input type="checkbox" class="switch"></div></div>
+<div class="card"><div class="row"><label>VISUAL OPTIONS</label><input type="checkbox" class="switch"></div><div class="subrow">Show status panel <input type="checkbox" class="switch"></div></div></section>
+<section id="manage" class="page hidden"><h2>MANAGE</h2><div class="card menu"><button data-modal="Update Notes">UPDATE NOTES <span>›</span></button><button data-modal="Setup Guide">SETUP GUIDE <span>›</span></button><button data-modal="Telegram">TELEGRAM <span>›</span></button><button data-modal="Discord">DISCORD <span>›</span></button><button data-modal="WhatsApp">WHATSAPP <span>›</span></button></div></section>
+<nav><button data-page="active">♙<small>ACTIVE</small></button><button data-page="features" class="selected">☷<small>FEATURES</small></button><button data-page="manage">⚙<small>MANAGE</small></button></nav></div>
+<div id="modal" class="overlay hidden"><section class="card modal"><button id="close">✕</button><h3 id="modaltitle"></h3><p id="modalbody">This section is a local demo placeholder. Add your own legitimate help text or community link.</p></section></div>
+<script src="app.js"></script></body></html>
